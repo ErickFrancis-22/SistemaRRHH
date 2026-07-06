@@ -1,0 +1,6 @@
+@SistemaRRHH_HostAddress = http://localhost:5236
+
+GET {{SistemaRRHH_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
